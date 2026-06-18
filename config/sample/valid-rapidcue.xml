@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RapidCueFile>
+    <memberId>M12345</memberId>
+    <submitterReference>SUB-20260616-001</submitterReference>
+    <transactionDate>2026-06-16</transactionDate>
+    <payload>Example payload</payload>
+</RapidCueFile>

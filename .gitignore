@@ -1,0 +1,12 @@
+target/
+dependency-reduced-pom.xml
+*.log
+*.tmp
+work/
+
+.idea/
+.vscode/
+.DS_Store
+
+application-local.properties
+*.env
